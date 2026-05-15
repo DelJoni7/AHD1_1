@@ -1,0 +1,84 @@
+body {
+  font-family: Arial;
+  margin: 0px;
+  padding: 0px;
+  background: linear-gradient(90deg, rgb(158, 42, 43) 0%, rgb(193, 18, 31) 50%, rgb(120, 0, 0) 100%);
+  height: 100vb;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #8d0801;
+  color: #fefae0;
+  padding: 15px;
+}
+
+.giro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  background-color: #aed9e0;
+  color: #fdf0d5;
+  font-size: 26px;
+}
+
+.contenedor {
+  padding: 20px;
+}
+
+.grid-planes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .grid-planes {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid-entrenadores {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .grid-entrenadores {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background-color: #fefae0;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+.card h3 {
+  color: #8d0801;
+}
+.card button {
+  background-color: #aed9e0;
+  color: black;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.card button:hover {
+  background-color: #c1121f;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #aed9e0;
+}
+
+/*# sourceMappingURL=style.css.map */

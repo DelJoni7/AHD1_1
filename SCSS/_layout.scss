@@ -1,0 +1,60 @@
+body{
+    font-family: $fuente;
+    margin: 0px;
+    padding: 0px;
+    background: linear-gradient($color-fondo);
+    height: 100vb;
+    box-sizing: border-box;
+}
+.header{
+    @include flexCenter;
+    background-color: $color-claro;
+    color: $color-blanco;
+    padding: 15px;
+}
+.giro{
+    @include flexCenter;
+    height: 200px;
+    background-color: $color-primario;
+    color: $color-terciario;
+    font-size: 26px;
+}
+.contenedor{
+    padding: 20px;
+}
+.grid-planes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    @include responsive(768px){
+        grid-template-columns: 1fr
+    };
+}
+.grid-entrenadores{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+    @include responsive(768px){
+        grid-template-columns: 1fr;
+    }
+}
+.card{
+    background-color: $color-blanco;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+
+    h3{
+        color: $color-claro;
+    }
+    button{
+        @include botonReutulizable
+    }
+}
+
+.footer{
+    @include flexCenter;
+    background-color: $color-primario;
+}
